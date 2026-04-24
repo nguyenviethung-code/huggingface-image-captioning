@@ -1,0 +1,6 @@
+altair
+pandas
+streamlit
+tensorflow-cpu
+Pillow
+numpy
